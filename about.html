@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Plants</title>
+  <style>
+     body {
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #fdfdfd;
+  color: #2c2c2c;
+}
+
+header {
+  background: linear-gradient(135deg, #362e8b, #3cb371);
+  padding: 0.9rem;  
+  color: white;
+  text-align: center;
+  animation: fadeInDown 1.5s ease;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+nav {
+    background: linear-gradient(90deg, #006400, #228b22);
+  padding: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+  
+  display: flex;
+  justify-content: center;
+  
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  animation: slideIn 1.5s ease;
+  
+}
+
+
+nav a {
+    font-weight: 600;
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  position: relative;
+}
+nav a:hover {
+    color: #ffdd57;
+}
+nav a::after {
+    background: #ffdd57;
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  transition: width 0.3s ease;
+}
+nav a:hover::after {
+  width: 100%;
+}
+footer {
+  background: linear-gradient(90deg, #4CAF50, #2E7D32);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  animation: fadeInUp 1.5s ease;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.2);
+}
+footer p {
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-100%); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+      padding: 1rem;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 6px;
+    }
+
+    iframe, video, audio {
+      width: 100%;
+      margin-top: 1rem;
+      border-radius: 6px;
+    }
+
+    </style>
+    </head>
+<body>
+
+  <header>
+    <h1>Welcome to Fresh Plants</h1>
+    <p>Beautiful, healthy, and indoor-friendly plants</p>
+  </header>
+
+  <nav>
+    <a href="./index.html">Home</a>
+    <a href="./about.html">About</a>
+    <a href="./shop.html">Shop</a>
+    <a href="./contact.html">Contact</a>
+  </nav>
+  
+
+<section id="about" class="grid-container">
+    <div class="card">
+      <h2>About Us</h2>
+      <p>At Fresh Plants we bring beautiful healthy plants to your home and help you create a green and peaceful environment.</p>
+      <img src="https://fedandfit.com/wp-content/uploads/2020/06/houseplants-scaled-e1593515074870.jpeg" alt="Indoor Plants">
+    </div>
+
+    <div class="card">
+      <h2>Watch indoor plants video</h2>
+      <video controls>
+        <source src="6853911-hd_1080_2048_25fps.mp4" type="video/mp4">
+        Your browser does not support video.
+      </video>
+    </div>
+
+    <div class="card">
+      <h2>Listen to Nature</h2>
+      <audio controls>
+        <source src="./rainsound.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+    </div>
+
+    <div class="card">
+      <h2>Explore More</h2>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/YoaXW5jWpCM?si=yLPk1xA0DrKnXZdF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </section>
+
+<footer>
+
+<p>© 2026 Fresh Plants. All rights reserved.</p>
+
+</footer>
+</body>
+</html>
+
+
